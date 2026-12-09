@@ -1,0 +1,7 @@
+# DSH「自由时间」
+# 这一行激活宿主半边：注册 free_time 工具。
+#
+# ⚠ id 就是设置页那边的配置命名空间 / 日志前缀。
+- insert:
+    - id: free-time
+      name: 'dsh-free-time'

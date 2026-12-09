@@ -1,0 +1,24 @@
+{
+  "name": "dsh-free-time",
+  "version": "0.1.0",
+  "description": "自由时间（dsh-free-time）：DSH 插件。用现实世界的时间当预算，一轮一轮往下做事——开了窗口以后，每做完一件事调一次 free_time，没到点就再来一轮，到点自动收。",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2"
+  },
+  "keywords": ["deepseek-harness", "dsh-plugin", "free-time", "autonomy"],
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "cordis.patch.yml"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
