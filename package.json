@@ -23,8 +23,10 @@
   },
   "files": [
     "lib",
+    "tests",
     "cordis.patch.yml",
     "README.md",
+    "README.en.md",
     "LICENSE"
   ],
   "dsh": {
@@ -40,5 +42,8 @@
         "react"
       ]
     }
+  },
+  "scripts": {
+    "test": "node tests/smoke.mjs"
   }
 }
