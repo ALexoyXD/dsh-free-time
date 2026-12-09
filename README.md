@@ -1,5 +1,7 @@
 # dsh-free-time
 
+> 介绍片（56 秒）：https://www.bilibili.com/video/BV1pwCBzBERS
+
 > English: [README.en.md](./README.en.md)
 
 给 DSH 装一段「自由时间」：用现实世界的小时当预算，一轮一轮往下做事。
