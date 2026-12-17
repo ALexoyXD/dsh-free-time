@@ -30,7 +30,7 @@ A panel in DSH Settings (「自由时间」 section) with three controls; values
 | Setting | Default | Range | Meaning |
 | --- | --- | --- | --- |
 | **Window** | 60 min | 5–180 | How long one session may run. Ends on its own. A budget, not a limit — `stop` any time |
-| **Auto interval** | 360 s | 0–1800 | Seconds between rounds. Set 0 to turn the auto round off and drive it by hand |
+| **Auto interval** | 360 s | 0–1800 | After a round finishes, wait at least this long before checking the clock and sending the next prompt. If the session is still busy it waits for idle instead of piling messages into the queue. Set 0 to turn the auto round off and drive it by hand |
 | **Master switch** | on | — | Off = the tool stays but `start` refuses |
 
 Two more fields in the JSON, not in the panel: `会话` (pin to a session id; empty = the live one) and `触发文案` (the line sent each round).
